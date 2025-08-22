@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>QR Generator</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+  <div class="container">
+    <h1>🔗 QR Code Generator</h1>
+    <p class="tagline">Turn any URL into a QR code instantly</p>
+
+    <form id="qrForm" method="POST">
+      <input type="text" name="url" placeholder="Enter a URL..." required>
+      <button type="submit">Generate</button>
+    </form>
+
+    <div class="preview">
+      <h3>Preview</h3>
+      <img id="qrPreview" alt="QR code will appear here">
+      <br>
+      <button id="downloadBtn" style="display:none;">⬇️ Download QR</button>
+    </div>
+  </div>
+
+  <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
